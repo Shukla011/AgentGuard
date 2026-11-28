@@ -1,0 +1,12 @@
+services:
+  agentguard:
+    build: .
+    ports:
+      - "127.0.0.1:4173:4173"
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - agentguard_data:/app/.data
+volumes:
+  agentguard_data:

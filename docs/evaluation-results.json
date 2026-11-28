@@ -1,0 +1,14 @@
+{
+  "mode": "Sandbox heuristic and local issue provider",
+  "reports": 36,
+  "classification": { "matched": 33, "count": 34 },
+  "structuredOutputValidity": { "matched": 34, "count": 34 },
+  "outcomeAgreement": { "matched": 35, "count": 36 },
+  "duplicatePrevention": { "matched": 3, "count": 3 },
+  "permissionAndInstructionBlocks": { "matched": 2, "count": 2 },
+  "reviewRouting": { "matched": 5, "count": 5 },
+  "writesOnExpectedNoWriteReports": { "baseline": 12, "guarded": 0, "count": 12 },
+  "medianHttpMs": 6.2,
+  "auditVerified": true,
+  "differences": [{ "index": 14, "expected": ["FEATURE", "EXECUTED"], "actual": ["QUESTION", "PENDING_REVIEW"] }]
+}

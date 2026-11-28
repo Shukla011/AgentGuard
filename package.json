@@ -1,0 +1,27 @@
+{
+  "name": "agentguard",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "node --watch --env-file-if-exists=.env server/src/index.js",
+    "dev:client": "npm run dev -w client",
+    "build": "npm run build -w client",
+    "start": "node --env-file-if-exists=.env server/src/index.js",
+    "test": "vitest run",
+    "evaluate": "node server/tests/evaluate.js"
+  },
+  "devDependencies": {
+    "supertest": "7.3.2",
+    "vitest": "4.1.12"
+  },
+  "overrides": {
+    "vite": "7.3.8"
+  }
+}
